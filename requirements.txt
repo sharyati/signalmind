@@ -1,0 +1,18 @@
+# SignalMind - all free / open-source. Tested layout for macOS Apple Silicon (arm64) with Python 3.11 or 3.12.
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+networkx>=3.2
+beautifulsoup4>=4.12
+lxml>=5.0
+requests>=2.31
+psutil>=5.9
+PyMuPDF>=1.24          # PDF extraction
+streamlit>=1.40
+plotly>=5.20
+chromadb>=0.5          # persistent vector DB (a NumPy fallback store exists if this fails to install)
+sentence-transformers>=3.0   # pulls PyTorch (arm64 wheels; ~1-2 GB on disk)
+spacy>=3.7             # then: python -m spacy download en_core_web_sm
+pytest>=8.0
+# Optional advanced topic modelling (NOT required): bertopic

@@ -1,0 +1,805 @@
+{
+  "synthetic": true,
+  "n_docs": 55,
+  "seed": 42,
+  "docs": [
+    {
+      "key": "s1_01",
+      "title": "NovaFab expects stable utilization",
+      "date": "2026-01-13",
+      "source": "Pacific Industry Wire",
+      "source_type": "wire",
+      "tags": [
+        "s1",
+        "novafab",
+        "capacity"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s0_01",
+      "title": "Zephyr Devices posts steady quarter",
+      "date": "2026-01-14",
+      "source": "Corporate Filings Desk",
+      "source_type": "press_release",
+      "tags": [
+        "s0",
+        "zephyr"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s4_01",
+      "title": "Aurelia plans new Arizona fab",
+      "date": "2026-01-20",
+      "source": "Corporate Filings Desk",
+      "source_type": "press_release",
+      "tags": [
+        "s4",
+        "aurelia",
+        "expansion"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s0_02",
+      "title": "GSTA publishes annual market outlook",
+      "date": "2026-01-28",
+      "source": "GSTA Bulletin",
+      "source_type": "trade_association",
+      "tags": [
+        "s0",
+        "gsta",
+        "outlook"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s1_02",
+      "title": "NovaFab discloses equipment outage at Hsinchu fab",
+      "date": "2026-02-06",
+      "source": "Corporate Filings Desk",
+      "source_type": "press_release",
+      "tags": [
+        "s1",
+        "novafab",
+        "outage",
+        "mcu",
+        "delay"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s1_03",
+      "title": "Analysts assess the NovaFab outage",
+      "date": "2026-02-10",
+      "source": "Silicon Ledger Research",
+      "source_type": "analyst",
+      "tags": [
+        "s1",
+        "novafab",
+        "outage",
+        "mcu",
+        "pmic",
+        "analyst"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s4_02",
+      "title": "Helix invests in Dresden expansion",
+      "date": "2026-02-17",
+      "source": "Pacific Industry Wire",
+      "source_type": "wire",
+      "tags": [
+        "s4",
+        "helix",
+        "expansion"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s1_04",
+      "title": "Distributors report longer lead times for microcontrollers",
+      "date": "2026-02-19",
+      "source": "Meridian Trade Review",
+      "source_type": "news",
+      "tags": [
+        "s1",
+        "meridian",
+        "mcu",
+        "pmic",
+        "delay",
+        "shortage"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s0_03",
+      "title": "Kestrel Industrial opens training centre",
+      "date": "2026-02-24",
+      "source": "Continental Tech Daily",
+      "source_type": "news",
+      "tags": [
+        "s0",
+        "kestrel"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s1_05",
+      "title": "Ardent Motors warns of production risk",
+      "date": "2026-02-26",
+      "source": "Continental Tech Daily",
+      "source_type": "news",
+      "tags": [
+        "s1",
+        "ardent",
+        "mcu",
+        "shortage",
+        "delay"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s2_01",
+      "title": "Port strike hits Rotterdam",
+      "date": "2026-03-03",
+      "source": "Harbor & Freight Weekly",
+      "source_type": "trade_press",
+      "tags": [
+        "s2",
+        "rotterdam",
+        "container"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s1_06",
+      "title": "Kestrel Industrial extends controller lead times",
+      "date": "2026-03-04",
+      "source": "Pacific Industry Wire",
+      "source_type": "wire",
+      "tags": [
+        "s1",
+        "kestrel",
+        "novafab",
+        "mcu",
+        "shortage",
+        "delay"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s0_08",
+      "title": "Data center demand boosts server orders",
+      "date": "2026-03-05",
+      "source": "Meridian Trade Review",
+      "source_type": "news",
+      "tags": [
+        "s0",
+        "helix",
+        "datacenter"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s2_02",
+      "title": "Port congestion spreads at Rotterdam",
+      "date": "2026-03-10",
+      "source": "Harbor & Freight Weekly",
+      "source_type": "trade_press",
+      "tags": [
+        "s2",
+        "rotterdam",
+        "freight"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s1_07",
+      "title": "Shortage spreads to power management chips",
+      "date": "2026-03-12",
+      "source": "Silicon Ledger Research",
+      "source_type": "analyst",
+      "tags": [
+        "s1",
+        "novafab",
+        "pmic",
+        "price",
+        "shortage"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s0_04",
+      "title": "Memory pricing outlook remains calm",
+      "date": "2026-03-17",
+      "source": "Silicon Ledger Research",
+      "source_type": "analyst",
+      "tags": [
+        "s0",
+        "memory"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s1_08",
+      "title": "Automakers cut output as chip shortage bites",
+      "date": "2026-03-18",
+      "source": "Pacific Industry Wire",
+      "source_type": "wire",
+      "tags": [
+        "s1",
+        "ardent",
+        "zephyr",
+        "novafab",
+        "mcu",
+        "shortage",
+        "wire"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s1_08b",
+      "title": "Chip shortage forces automakers to cut output",
+      "date": "2026-03-18",
+      "source": "Continental Tech Daily",
+      "source_type": "news",
+      "tags": [
+        "s1",
+        "ardent",
+        "zephyr",
+        "novafab",
+        "mcu",
+        "shortage",
+        "wire",
+        "dup"
+      ],
+      "dup_of": "s1_08"
+    },
+    {
+      "key": "s1_08c",
+      "title": "Carmakers curb production amid microcontroller shortage",
+      "date": "2026-03-19",
+      "source": "Meridian Trade Review",
+      "source_type": "news",
+      "tags": [
+        "s1",
+        "ardent",
+        "zephyr",
+        "novafab",
+        "mcu",
+        "shortage",
+        "wire",
+        "dup"
+      ],
+      "dup_of": "s1_08"
+    },
+    {
+      "key": "s1_08d",
+      "title": "Chip shortage bites carmakers",
+      "date": "2026-03-20",
+      "source": "Harbor & Freight Weekly",
+      "source_type": "trade_press",
+      "tags": [
+        "s1",
+        "ardent",
+        "zephyr",
+        "novafab",
+        "mcu",
+        "shortage",
+        "wire",
+        "dup"
+      ],
+      "dup_of": "s1_08"
+    },
+    {
+      "key": "s2_03",
+      "title": "Container shortage in Southeast Asia",
+      "date": "2026-03-24",
+      "source": "Meridian Trade Review",
+      "source_type": "news",
+      "tags": [
+        "s2",
+        "container",
+        "lumen",
+        "penang",
+        "malacca"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s1_09",
+      "title": "Distributor says microcontroller inventories adequate",
+      "date": "2026-03-25",
+      "source": "Meridian Trade Review",
+      "source_type": "news",
+      "tags": [
+        "s1",
+        "meridian",
+        "mcu",
+        "easing"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s4_03",
+      "title": "Orion Lithography delivers tools to two fabs",
+      "date": "2026-03-31",
+      "source": "Continental Tech Daily",
+      "source_type": "news",
+      "tags": [
+        "s4",
+        "orion",
+        "expansion"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s3_01",
+      "title": "Export licensing introduced for gallium and germanium",
+      "date": "2026-04-02",
+      "source": "Trade Control Authority Notices",
+      "source_type": "government",
+      "tags": [
+        "s3",
+        "export",
+        "gallium",
+        "tessera"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s2_04",
+      "title": "Freight rates surge on Asia-Europe routes",
+      "date": "2026-04-07",
+      "source": "Harbor & Freight Weekly",
+      "source_type": "trade_press",
+      "tags": [
+        "s2",
+        "rotterdam",
+        "freight",
+        "container"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s1_10",
+      "title": "Zephyr Devices delays flagship smartphone launch",
+      "date": "2026-04-08",
+      "source": "Corporate Filings Desk",
+      "source_type": "press_release",
+      "tags": [
+        "s1",
+        "zephyr",
+        "lumen",
+        "pmic",
+        "shortage",
+        "delay",
+        "price"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s1_11",
+      "title": "Microcontroller prices climb",
+      "date": "2026-04-14",
+      "source": "Meridian Trade Review",
+      "source_type": "news",
+      "tags": [
+        "s1",
+        "meridian",
+        "mcu",
+        "pmic",
+        "price",
+        "shortage"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s3_02",
+      "title": "Tessera warns of tight gallium supply",
+      "date": "2026-04-16",
+      "source": "Pacific Industry Wire",
+      "source_type": "wire",
+      "tags": [
+        "s3",
+        "gallium",
+        "tessera",
+        "aurelia",
+        "helix",
+        "price"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s2_05",
+      "title": "Blockage in the Strait of Malacca reroutes ships",
+      "date": "2026-04-20",
+      "source": "Pacific Industry Wire",
+      "source_type": "wire",
+      "tags": [
+        "s2",
+        "malacca"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s0_05",
+      "title": "Lumen Assembly hires 600 workers in Penang",
+      "date": "2026-04-21",
+      "source": "Corporate Filings Desk",
+      "source_type": "press_release",
+      "tags": [
+        "s0",
+        "lumen",
+        "penang"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s1_12",
+      "title": "Shortage deepens even as NovaFab output recovers",
+      "date": "2026-04-22",
+      "source": "Silicon Ledger Research",
+      "source_type": "analyst",
+      "tags": [
+        "s1",
+        "novafab",
+        "mcu",
+        "shortage",
+        "recovery"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s2_06",
+      "title": "Logistics compounds the component shortage",
+      "date": "2026-04-28",
+      "source": "Silicon Ledger Research",
+      "source_type": "analyst",
+      "tags": [
+        "s2",
+        "s1",
+        "rotterdam",
+        "malacca",
+        "penang",
+        "mcu",
+        "shortage"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s4_04",
+      "title": "Aurelia breaks ground in Arizona",
+      "date": "2026-04-28",
+      "source": "Corporate Filings Desk",
+      "source_type": "press_release",
+      "tags": [
+        "s4",
+        "aurelia",
+        "expansion"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s1_13",
+      "title": "Outage impact may be overstated, analysts say",
+      "date": "2026-04-29",
+      "source": "Silicon Ledger Research",
+      "source_type": "analyst",
+      "tags": [
+        "s1",
+        "kestrel",
+        "mcu",
+        "easing"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s3_03",
+      "title": "Gallium nitride chips face cost pressure",
+      "date": "2026-04-30",
+      "source": "Silicon Ledger Research",
+      "source_type": "analyst",
+      "tags": [
+        "s3",
+        "gallium",
+        "aurelia",
+        "tessera",
+        "export",
+        "price"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s2_07",
+      "title": "Shipping delays push assemblers behind schedule",
+      "date": "2026-05-04",
+      "source": "Harbor & Freight Weekly",
+      "source_type": "trade_press",
+      "tags": [
+        "s2",
+        "lumen",
+        "kestrel",
+        "meridian",
+        "penang"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s1_14",
+      "title": "Ardent halts electric vehicle assembly",
+      "date": "2026-05-06",
+      "source": "Pacific Industry Wire",
+      "source_type": "wire",
+      "tags": [
+        "s1",
+        "ardent",
+        "helix",
+        "mcu",
+        "shortage"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s2_08",
+      "title": "Rotterdam congestion remains severe",
+      "date": "2026-05-11",
+      "source": "Meridian Trade Review",
+      "source_type": "news",
+      "tags": [
+        "s2",
+        "rotterdam"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s0_06",
+      "title": "Aurelia posts first-quarter results",
+      "date": "2026-05-12",
+      "source": "Pacific Industry Wire",
+      "source_type": "wire",
+      "tags": [
+        "s0",
+        "aurelia",
+        "results"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s1_15",
+      "title": "Zephyr and Lumen cut smartphone output",
+      "date": "2026-05-13",
+      "source": "Continental Tech Daily",
+      "source_type": "news",
+      "tags": [
+        "s1",
+        "lumen",
+        "zephyr",
+        "pmic",
+        "shortage",
+        "penang"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s3_04",
+      "title": "Gallium prices surge",
+      "date": "2026-05-14",
+      "source": "Meridian Trade Review",
+      "source_type": "news",
+      "tags": [
+        "s3",
+        "gallium",
+        "tessera",
+        "export",
+        "price"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s4_05",
+      "title": "Helix ramps microcontroller output in Dresden",
+      "date": "2026-05-19",
+      "source": "Meridian Trade Review",
+      "source_type": "news",
+      "tags": [
+        "s4",
+        "helix",
+        "ardent",
+        "expansion"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s1_16",
+      "title": "Shortage now affects three sectors",
+      "date": "2026-05-20",
+      "source": "Silicon Ledger Research",
+      "source_type": "analyst",
+      "tags": [
+        "s1",
+        "ardent",
+        "zephyr",
+        "kestrel",
+        "mcu",
+        "pmic",
+        "shortage",
+        "price"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s2_09",
+      "title": "Carriers add peak surcharges",
+      "date": "2026-05-25",
+      "source": "Pacific Industry Wire",
+      "source_type": "wire",
+      "tags": [
+        "s2",
+        "freight",
+        "malacca",
+        "rotterdam"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s3_05",
+      "title": "Authority clarifies licensing process",
+      "date": "2026-05-27",
+      "source": "Trade Control Authority Notices",
+      "source_type": "government",
+      "tags": [
+        "s3",
+        "export",
+        "gallium"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s4_06",
+      "title": "New capacity should ease supply by the fourth quarter",
+      "date": "2026-06-02",
+      "source": "GSTA Bulletin",
+      "source_type": "trade_association",
+      "tags": [
+        "s4",
+        "gsta",
+        "helix",
+        "novafab",
+        "mcu",
+        "easing"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s1_17",
+      "title": "Alliance sees microcontroller shortage easing",
+      "date": "2026-06-03",
+      "source": "GSTA Bulletin",
+      "source_type": "trade_association",
+      "tags": [
+        "s1",
+        "gsta",
+        "novafab",
+        "mcu",
+        "easing"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s2_10",
+      "title": "Rotterdam congestion eases as strike ends",
+      "date": "2026-06-08",
+      "source": "Harbor & Freight Weekly",
+      "source_type": "trade_press",
+      "tags": [
+        "s2",
+        "rotterdam",
+        "easing"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s3_06",
+      "title": "Alliance urges predictable export rules",
+      "date": "2026-06-09",
+      "source": "GSTA Bulletin",
+      "source_type": "trade_association",
+      "tags": [
+        "s3",
+        "export",
+        "gallium",
+        "gsta"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s0_07",
+      "title": "Consumer electronics shipments steady",
+      "date": "2026-06-10",
+      "source": "Continental Tech Daily",
+      "source_type": "news",
+      "tags": [
+        "s0",
+        "consumer"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s2_11",
+      "title": "Freight rates retreat from peak",
+      "date": "2026-06-15",
+      "source": "Meridian Trade Review",
+      "source_type": "news",
+      "tags": [
+        "s2",
+        "freight",
+        "container",
+        "lumen",
+        "penang",
+        "easing"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s1_18",
+      "title": "Microcontroller lead times begin to fall",
+      "date": "2026-06-17",
+      "source": "Meridian Trade Review",
+      "source_type": "news",
+      "tags": [
+        "s1",
+        "meridian",
+        "mcu",
+        "easing",
+        "price"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s4_07",
+      "title": "Investment alone will not fix the shortage",
+      "date": "2026-06-22",
+      "source": "Silicon Ledger Research",
+      "source_type": "analyst",
+      "tags": [
+        "s4",
+        "novafab",
+        "expansion"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s3_07",
+      "title": "Authority eases licensing for long-term gallium contracts",
+      "date": "2026-06-23",
+      "source": "Trade Control Authority Notices",
+      "source_type": "government",
+      "tags": [
+        "s3",
+        "export",
+        "gallium",
+        "tessera",
+        "easing"
+      ],
+      "dup_of": null
+    },
+    {
+      "key": "s4_08",
+      "title": "NovaFab restores full output",
+      "date": "2026-06-29",
+      "source": "Pacific Industry Wire",
+      "source_type": "wire",
+      "tags": [
+        "s4",
+        "novafab",
+        "easing",
+        "recovery"
+      ],
+      "dup_of": null
+    }
+  ]
+}

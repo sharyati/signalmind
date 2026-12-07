@@ -1,0 +1,55 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.env
+*.key
+secrets*
+# Local state: databases, vectors, graphs, private uploads, caches
+data/uploads/*
+data/processed/*
+data/embeddings/*
+data/graphs/*
+data/exports/*
+data/*.db
+data/*.sqlite*
+data/settings.json
+# Keep the synthetic demo corpus + directory placeholders
+!data/sample_corpus/
+!data/**/.gitkeep
+# Model weights (Ollama stores its own models outside the repo)
+*.gguf
+*.safetensors
+*.bin
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Test and cache files
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
